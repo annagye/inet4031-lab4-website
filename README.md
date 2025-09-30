@@ -1,3 +1,9 @@
+# Lab 4 Website
+
+This repository contains the Lab 4 website for INET4031.  
+It demonstrates basic HTML and JavaScript by using buttons to turn a lightbulb image on and off.  
+Updated by Anna Gye – background color, text, and name have been customized.  
+
 # INET4031 - Module 6 - Working with Remote Systems
 
 ## Instructions, files, code for Lab 6.
